@@ -75,3 +75,8 @@ These are also available but I excluded for now:
 * Shoot weight before removing wilted leaves (g)
 * Shoot weight after removing wilted leaves (g)
 * Root weight (g)
+
+# Source
+Original data sourced from https://data.mendeley.com/datasets/g6cm3v3wdp/5
+
+Shalash, Omar; Hassan, Nayira; Métwalli, Ahmed; Elhefny, Alia (2025), “HydroGrowNet of Batavia Dataset”, Mendeley Data, V5, doi: 10.17632/g6cm3v3wdp.5
