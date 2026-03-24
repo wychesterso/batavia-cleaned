@@ -1,4 +1,16 @@
-#
+# V2
+
+Notes:
+* Added column "month" to identify which of the 3 months the replicate/treatment is from.
+* 2nd month nutrient data is sus -- acid consumption is missing entirely, and nutrient solution addition is abnormally low and has missing timestamp
+
+Stats:
+* 3 months
+* Each month has 4-6 replicate/treatment combinations
+* Each combination has 10-12 plants
+* 193 plants total
+
+# V1
 
 Parsed from the Batavia lettuce growth dataset.
 
